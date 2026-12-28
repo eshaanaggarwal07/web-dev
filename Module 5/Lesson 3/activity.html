@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title> My friendlist</title>
+    </head>
+    <body>
+        <h1>My Friend Sorter</h1>
+        <p>Sort and label your friends using JavaScript array methods!</p>
+        <h2>Friends Names</h2>
+        <button onclick="sort_asc()">Sort A to Z</button>
+        <button onclick="sort_desc()">Sort Z to A</button>
+        <p id="sorted_order"></p>
+
+        <h2>no</h2>
+        <button onclick="sort_no_asc()">ascending</button>
+        <button onclick="sort_no_desc()">descending</button>
+        <p id="no"></p>
+
+        <button onclick="create_new_array()">L</button>
+        <p id="add_fill"></p>
+        <script>
+            var friends = ["Robin","Aspading","Tim","Jephry"]
+            var no_order =[20,45,2,5]
+            function sort_asc()
+            {
+                var x = friends.sort()
+                document.getElementById("sorted_order").innerHTML = x
+            }
+
+            function sort_desc()
+             {
+                var x = friends.sort()
+                    var y = x.reverse()
+                    document.getElementById("sorted_order").innerHTML = y
+                }
+                function sort_no_asc ()
+                {
+                    var z = no_order.sort(function (x,y){return x-y})
+                    document.getElementById("no").innerHTML = z
+                }
+            function sort_no_desc ()
+            {
+                var a = no_order.sort(function (x,y){return y-x})
+                document.getElementById("no").innerHTML = a
+            }
+            function create_new_array ()
+            {
+                var c = no_order.map(function (b){return b+ " cars"})
+                document.getElementById("add_fill").innerHTML = c
+            }
+        </script>
+    </body>
+</html>

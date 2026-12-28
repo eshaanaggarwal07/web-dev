@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>foood</title>
+    </head>
+    <body>
+        <h1>My delivery Tracker</h1>
+
+        <button onclick="show()">Save order</button>
+        <button onclick="start()">Start Delivery</button>
+        <div>Json Text:<span id="json"></span></div>
+        <div>Loaded item : <span id="item"></span></div>
+        <div>Loaded price: <span id="price"></span></div>
+        <div>Status : <span id="status"></span></div>
+        <div>Result : <span id="Result"></span></div>
+        <script>
+                var order = { item: "Pizza", price: 5, shop_name: "Dominoz"}
+
+                function show()
+                {
+                    var order_string = JSON.stringify(order);
+                    document.getElementById("json").innerText = order_string
+
+                    var order_item = JSON.parse(order_string)
+                    document.getElementById("item").innerText =order_item.item
+                    document.getElementById("price").innerText =order_item.price
+                }
+            
+        </script>
+    </body>
+</html>

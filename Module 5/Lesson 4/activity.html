@@ -1,0 +1,44 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>What  os the type</h1>
+        <button onclick="type_reveal()">Reavle the type</button>
+        <p id="type_check"></p>
+
+
+        <h2>Switch the type</h2>
+        <button onclick="type_string()">Reavle the type</button>
+        <p id="type_check2"></p>
+
+        <button onclick="search()">search</button>
+        <p id="word">Eshaan is a bad boy!!</p>
+        <p id="search_word"></p>
+        <p id="replace"></p>
+        <script>
+            function  type_reveal ()
+            {
+            var x = "eshaan"
+            var y = 2
+            var z = true
+            document.getElementById ("type_check").innerText = "The data type of x is: " + typeof x+"\n"+"The Data type of y: "+ typeof y + "\n"+ "thedatatype of z: "+ typeof z
+            }
+
+               function type_string() {
+                    var x = "5"
+                    var y = 2
+                    var z ="100ab"
+                    document.getElementById("type_check2").innerText = "String to no convertion of x is: " + Number(x) +"the data type of converted x "+ typeof Number(x)  + "\n" +  " no to string convertion of x is: " + String(y) + "the data type of converted y: " +typeof String(y)+"\n"+ "String to no convertion of z is: " + Number(z) +"the data type of converted z "+ typeof Number(z) 
+                }
+                function search()
+                {
+                    var x = document.getElementById("word").innerText;
+                    var index = x.search("bad")
+                    document.getElementById("search_word").innerText = index
+                    var replace = x.replace("bad","good")
+                    document.getElementById("replace").innerText = replace
+                }
+            </script>
+    </body>
+</html>
