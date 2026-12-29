@@ -24,7 +24,27 @@
                     document.getElementById("item").innerText =order_item.item
                     document.getElementById("price").innerText =order_item.price
                 }
-            
+                async function start(){
+                    document.getElementById("status").innerText = "Order Recived"
+                setTimeout(function() {
+                            document.getElementById("status").innerText = "Preparing your order ...."
+                        }
+                    ,5000)
+                    await delay (4000)
+                    document.getElementById("status").innerText = "Out for delivery!"
+                     await delay(4000)
+                    document.getElementById("Result").innerText = "Order Recived"
+                }
+                function delay(ms)
+                {
+                    var promise1= new Promise(
+                        function(resolve)
+                        {
+                            setTimeout(resolve,ms)
+                        }
+                    )
+                    return promise1;
+                }
         </script>
     </body>
 </html>
